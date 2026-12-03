@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <parent><groupId>cat.fortune</groupId><artifactId>ihedioha_fortune_DI03_Assignment</artifactId><version>1.0</version></parent>
+    <artifactId>rellotge-demo</artifactId>
+    <properties><exec.mainClass>cat.fortune.rellotge.demo.ProvaRellotge</exec.mainClass></properties>
+    <dependencies>
+        <dependency><groupId>cat.fortune</groupId><artifactId>rellotge-component</artifactId><version>1.0</version></dependency>
+    </dependencies>
+    <build><plugins>
+        <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-jar-plugin</artifactId>
+            <configuration><archive><manifest>
+                <mainClass>cat.fortune.rellotge.demo.ProvaRellotge</mainClass>
+                <addClasspath>true</addClasspath>
+            </manifest></archive></configuration>
+        </plugin>
+        <plugin><groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.5.0</version></plugin>
+    </plugins></build>
+</project>
